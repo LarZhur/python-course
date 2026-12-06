@@ -1,0 +1,27 @@
+Домашнє завдання 7, крок A: схема бази моєї програми
+=====================================================
+
+Програма (з домашнього 5 або 6):
+Що зберігає база (1–2 речення):
+
+Таблиця 1: ____________
+    стовпець          тип        правила (PK, NOT NULL, UNIQUE, FK → ...)
+    id                INTEGER    PRIMARY KEY AUTOINCREMENT
+    ...
+
+Таблиця 2: ____________
+    стовпець          тип        правила
+    id                INTEGER    PRIMARY KEY AUTOINCREMENT
+    ..._id            INTEGER    FOREIGN KEY → таблиця1(id)
+    ...
+
+(таблиці 3–4 — за потреби)
+
+Зв'язки:
+    таблиця2.______ → таблиця1.id   (один до багатьох: один ____ має багато ____)
+
+Приклад (habits.db із заняття):
+    people(id, name, city)
+    habits(id, name, price_uah, category)
+    person_habits(person_id → people.id, habit_id → habits.id, times_per_week)
+    dreams(id, name, price_uah)
